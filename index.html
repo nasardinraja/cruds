@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cruds NSR</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="icon" type="image/png" href="nsr1.png">
+ 
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/noty/3.1.4/noty.css"
+      integrity="sha512-NXUhxhkDgZYOMjaIgd89zF2w51Mub53Ru3zCNp5LTlEzMbNNAjTjDbpURYGS5Mop2cU4b7re1nOIucsVlrx9fA=="
+      crossorigin="anonymous"
+    />
+   
+
+  
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <caption>
+      
+        <a class="icon" href="https://www.linkedin.com/in/nasreddine-el-khotfi-a91057352/" target="_blank"><img loading="lazy" width="60" height="60" src="linkedin.png" alt="LinkedIn"></a>
+    </caption>
+   
+    <div id="cruds">
+        <div id="header">
+            <h1>CRUDS</h1>
+            <p>Welcome to the CRUDS application</p>
+        </div>
+        <div id="input">
+            <input type="text" id="title" placeholder="write title of product">
+            <div id="inpp">
+                <input  onkeyup="gettolat()"  type="number" id="price" placeholder="price">
+                <input  onkeyup="gettolat()"  type="number" id="taxs" placeholder="taxs">
+                <input  onkeyup="gettolat()"  type="number" id="ads" placeholder="ads">
+                <input  onkeyup="gettolat()"  type="number" id="discount" placeholder="discount">
+                <small id="total"></small>
+            </div>
+            <input type="number" id="count" placeholder="count">
+            <input type="text" id="category" placeholder="category">
+            <button type="submit" id="create">Create</button>
+        </div>
+        <div id="output">
+            <div class="searchbar">
+                <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="search">
+                <div id="searchbtn">
+                    <button onclick="searchMoode(this.id)" id="searchtitle">Search by Title</button>
+                    <button onclick="searchMoode(this.id)" id="searchcategory">Search by Category</button>
+                </div>
+            </div>
+            <div id="DeleteAll"></div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>title</th>
+                        <th>price</th>
+                        <th>taxes</th>
+                        <th>ads</th>
+                        <th>category</th>
+                        <th>total</th>
+                        <th>update</th>
+                        <th>delete</th>
+
+
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                    
+                
+                </tbody>
+
+            </table>
+
+        </div>
+       
+    </div>
+     <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/noty/3.1.4/noty.min.js"
+      integrity="sha512-lOrm9FgT1LKOJRUXF3tp6QaMorJftUjowOWiDcG5GFZ/q7ukof19V0HKx/GWzXCdt9zYju3/KhBNdCLzK8b90Q=="
+      crossorigin="anonymous"
+    ></script>
+    <script
+  src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"
+  integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg=="
+  crossorigin="anonymous">
+</script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"
+      integrity="sha512-dqw6X88iGgZlTsONxZK9ePmJEFrmHwpuMrsUChjAw1mRUhUITE5QU9pkcSox+ynfLhL15Sv2al5A0LVyDCmtUw=="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+</body>
+</html>
+

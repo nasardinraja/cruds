@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: bisque;
+    color: cadetblue;
+}
+#cruds{
+    width: 90%;
+    margin: auto;
+}
+h1,p{
+    text-align:center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+input{
+    color: white;
+    background-color: rgb(51, 46, 46);
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border:none;
+    border-radius: 10px;
+    margin:4px 0;
+    padding: 4px;
+
+}
+input:focus{
+    background-color:rgb(6, 6, 6) ;
+    transform: scale(1.1);
+}
+#DeleteAll{
+    margin: 20px 0;
+}
+#inpp input{
+    width: 20%;
+}
+#total{
+    
+    background-color: red;
+
+    padding: 7px 7px;
+    border-radius: 10px;
+    color: white;
+
+}
+#total::before{
+    content: 'total :';
+}
+button{
+    color: white;
+    background-color: cadetblue;
+    width: 100%;
+    height: 30px;
+    border:none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+button:hover{
+    background-color:rgb(60, 71, 71) ;
+    letter-spacing: 3px;
+}
+#searchbtn{
+    display: flex;
+  
+    justify-content: space-between;
+}
+#searchbtn button{
+  width: 45%;
+}
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0px;
+}
+table th{
+    text-transform: uppercase;
+}
+th,td{
+    padding: 10px;
+}
+.noty_theme__metroui.noty_bar .noty_body {
+	background: green;
+	color: white;
+	border-radius: 0.28571429rem;
+	box-shadow: 0 0 0 1px green inset, 0 0 0 0 transparent;
+}
+.noty_theme__metroui.noty_type__error {
+	background: none;
+}
+.noty_theme__metroui.noty_bar.noty_type__error .noty_body {
+	background: red;
+	color: white;
+	border-radius: 0.28571429rem !important;
+	box-shadow: 0 0 0 1px red inset, 0 0 0 0 transparent;
+}
+caption {
+    display: flex;
+    flex-direction: column; /* stack children vertically */
+    align-items: center;    /* center horizontally */
+    justify-content: space-between; /* space between text and image */
+    height: 100px; /* or whatever height you want */
+}
+img{
+    position: fixed;
+    top: 3%;
+    background-color: rgb(6, 71, 151);
+    border:none;
+    border-radius: 50%;
+}
